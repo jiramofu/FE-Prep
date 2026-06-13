@@ -1,0 +1,108 @@
+.study-guide {
+  padding: 20px 0;
+}
+
+.study-guide > button {
+  margin-bottom: 20px;
+}
+
+.study-container {
+  background: white;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.study-header {
+  margin-bottom: 30px;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 20px;
+}
+
+.study-header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.study-header p {
+  font-size: 16px;
+  color: #666;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.action-buttons button {
+  min-width: 150px;
+}
+
+.sections {
+  margin-bottom: 30px;
+}
+
+.study-section {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  border-left: 4px solid #667eea;
+}
+
+.study-section h2 {
+  font-size: 22px;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.section-content {
+  line-height: 1.8;
+  color: #555;
+}
+
+.section-content p {
+  margin-bottom: 10px;
+}
+
+.section-content br {
+  content: "";
+  display: block;
+  height: 10px;
+}
+
+.bottom-actions {
+  display: flex;
+  justify-content: center;
+  padding-top: 30px;
+  border-top: 1px solid #ddd;
+}
+
+.btn-large {
+  min-width: 200px;
+}
+
+@media (max-width: 768px) {
+  .study-container {
+    padding: 20px;
+  }
+
+  .study-header h1 {
+    font-size: 24px;
+  }
+
+  .study-section {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-buttons button {
+    width: 100%;
+  }
+}
